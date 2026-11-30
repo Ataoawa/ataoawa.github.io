@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e8f0f7">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin · Ataoawa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-backdrop" aria-hidden="true"></div>
+  <header class="admin-topbar">
+    <a class="admin-brand" href="index.html">Ataoawa<span>✿</span><small>PRIVATE SPACE</small></a>
+    <div class="admin-top-actions">
+      <a class="back-home" href="index.html">返回首页 ↗</a>
+      <button class="logout-button" id="logoutButton" type="button">退出登录</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="welcome-section">
+      <div class="welcome-decoration" aria-hidden="true">✧</div>
+      <p class="admin-eyebrow">A LITTLE SPACE JUST FOR YOU</p>
+      <h1>我回来了。</h1>
+      <p class="welcome-subtitle">欢迎回来，<span id="adminDisplayName">Ataoawa</span>。这里安静地保存着一些等待回应的话。</p>
+    </section>
+
+    <section class="stats-grid" aria-label="信件统计">
+      <article class="stat-card"><span class="stat-icon">✉</span><div><p>等待回复</p><strong id="pendingCount">—</strong></div></article>
+      <article class="stat-card"><span class="stat-icon">♡</span><div><p>已经公开</p><strong id="publishedCount">—</strong></div></article>
+      <article class="stat-card"><span class="stat-icon">✧</span><div><p>信件总数</p><strong id="totalCount">—</strong></div></article>
+    </section>
+
+    <section class="mailbox-panel">
+      <div class="mailbox-heading">
+        <div><p class="admin-eyebrow">YOUR LITTLE MAILBOX</p><h2>信件管理</h2></div>
+        <button class="refresh-button" id="refreshButton" type="button"><span aria-hidden="true">↻</span> 刷新</button>
+      </div>
+      <div class="mail-tabs" role="tablist" aria-label="信件分类">
+        <button class="mail-tab active" id="pendingTab" type="button" role="tab" aria-selected="true">待回复 <span id="pendingTabCount">0</span></button>
+        <button class="mail-tab" id="publishedTab" type="button" role="tab" aria-selected="false">已公开 <span id="publishedTabCount">0</span></button>
+      </div>
+      <div class="mailbox-content">
+        <aside class="mail-list" id="mailList" aria-label="信件列表"><div class="mail-loading">正在整理信件……</div></aside>
+        <section class="mail-detail" id="mailDetail" aria-label="信件详情">
+          <div class="detail-placeholder"><span>✉</span><h3>选择一封信吧。</h3><p>每一封信，都值得被认真读完。</p></div>
+        </section>
+      </div>
+    </section>
+    <p class="admin-footer-note">Made with a little curiosity & lots of cornflowers. ✿</p>
+  </main>
+
+  <div class="delete-overlay" id="deleteOverlay" aria-hidden="true">
+    <section class="delete-dialog" role="alertdialog" aria-modal="true" aria-labelledby="deleteTitle" aria-describedby="deleteDescription">
+      <div class="delete-symbol">?</div>
+      <h2 id="deleteTitle">真的要删除这封信吗？</h2>
+      <p id="deleteDescription">删除之后，这封信和它的回复都无法恢复。</p>
+      <div class="delete-actions"><button id="cancelDelete" type="button">再想想</button><button id="confirmDelete" type="button">确认删除</button></div>
+    </section>
+  </div>
+  <div class="admin-toast" id="adminToast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
