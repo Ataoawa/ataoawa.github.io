@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -13,14 +14,14 @@
 </head>
 <body>
   <div class="page-backdrop" aria-hidden="true"></div>
-  <header class="topbar">
-  <a class="wordmark" href="#home" aria-label="回到首页">Ataoawa<span>✿</span></a>
 
-  <div style="display:flex; align-items:center; gap:8px;">
-    <a class="about-link" href="letters.html">匿名信 <span>✉</span></a>
-    <a class="about-link" href="#" title="关于我">关于我 <span>↗</span></a>
-  </div>
-</header>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="回到首页">Ataoawa<span>✿</span></a>
+    <div style="display:flex; align-items:center; gap:8px;">
+      <a class="about-link" href="letters.html">匿名信 <span>✉</span></a>
+      <a class="about-link" href="#" title="关于我">关于我 <span>↗</span></a>
+    </div>
+  </header>
 
   <main>
     <section class="hero" id="home">
@@ -104,8 +105,41 @@
   <footer class="footer">
     <span>Made with a little curiosity & lots of cornflowers.</span>
     <span>© <span id="yearText"></span> Ataoawa</span>
+    <button class="admin-entry" id="adminEntry" type="button">
+      <span aria-hidden="true">⌑</span> Admin
+    </button>
   </footer>
 
+  <!-- Admin Login -->
+  <div class="admin-login-overlay" id="adminLoginOverlay" aria-hidden="true">
+    <section class="admin-login-card" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+      <button class="admin-login-close" id="adminLoginClose" type="button" aria-label="关闭">×</button>
+
+      <div class="admin-login-symbol" aria-hidden="true">✧</div>
+      <p class="admin-login-eyebrow">A LITTLE PRIVATE SPACE</p>
+      <h2 id="adminLoginTitle">只有你知道的地方。</h2>
+      <p class="admin-login-description">请验证身份，再继续这段旅程。</p>
+
+      <form id="adminLoginForm">
+        <label for="adminEmail">管理员邮箱</label>
+        <input id="adminEmail" type="email" autocomplete="username" placeholder="Email" required>
+
+        <label for="adminPassword">密码</label>
+        <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Password" required>
+
+        <p class="admin-login-error" id="adminLoginError" role="alert"></p>
+
+        <button class="admin-login-submit" id="adminLoginSubmit" type="submit">
+          验证身份 <span>↗</span>
+        </button>
+      </form>
+
+      <p class="admin-login-footnote">This little space belongs to its owner.</p>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="script.js"></script>
+  <script src="admin-entry.js"></script>
 </body>
 </html>
