@@ -8,7 +8,7 @@
 
   const updateClock = () => {
     const now = new Date();
-    const weekdays = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
+    const weekdays = ["可怜星期日", "苦难星期一", "漫长星期二", "一般的星期三", "疯狂！星期四！", "爽爽爽！星期五！", "爽玩星期六"];
     dateEl.textContent = `${now.getFullYear()}年${now.getMonth() + 1}月${now.getDate()}日  ${weekdays[now.getDay()]}`;
     timeEl.textContent = now.toLocaleTimeString("zh-CN", { hour12: false });
     yearEl.textContent = now.getFullYear();
