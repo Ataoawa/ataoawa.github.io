@@ -1,128 +1,108 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101522">
-  <meta name="description" content="随便做了一点我喜欢的东西咩 just do what i want ^^">
-  <title>Ataoawa — Creative Space</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #101522;
-      color: #e9eaf2;
-      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
-      line-height: 1.7;
-    }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1080px, 88%); margin: auto; }
-    header {
-      padding: 26px 0;
-      border-bottom: 1px solid #ffffff16;
-    }
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-    .logo { font-size: 23px; font-weight: 750; letter-spacing: 1px; }
-    .nav-links { display: flex; gap: 25px; color: #b8bfd1; font-size: 14px; }
-    .nav-links a:hover { color: #d9b8ff; }
-    .hero { padding: 115px 0 100px; }
-    .eyebrow { color: #c7a7f5; letter-spacing: 3px; font-size: 12px; }
-    h1 {
-      font-size: clamp(48px, 9vw, 88px);
-      line-height: 1.12;
-      margin: 20px 0;
-      letter-spacing: -3px;
-    }
-    h1 span { color: #c7a7f5; }
-    .intro { color: #aeb6c9; font-size: 18px; max-width: 580px; }
-    .hero-note { color: #8993aa; margin-top: 28px; }
-    .section { padding: 55px 0 75px; }
-    .section-title { font-size: 25px; margin-bottom: 25px; }
-    .card {
-      background: linear-gradient(135deg, #20283b, #171e2d);
-      border: 1px solid #ffffff16;
-      border-radius: 18px;
-      padding: 30px;
-      transition: transform .2s, border-color .2s;
-    }
-    .card:hover { transform: translateY(-4px); border-color: #b99ae966; }
-    .tag { color: #c7a7f5; font-size: 12px; letter-spacing: 2px; }
-    .card h3 { font-size: 23px; margin: 12px 0 8px; }
-    .card p { color: #aeb6c9; margin: 0; }
-    .card-link { display: inline-block; margin-top: 20px; color: #d7c1fa; }
-    .about { color: #aeb6c9; max-width: 650px; }
-    footer {
-      border-top: 1px solid #ffffff16;
-      padding: 28px 0;
-      color: #8993aa;
-      font-size: 13px;
-    }
-    @media(max-width: 600px) {
-      .nav-links { gap: 12px; font-size: 12px; }
-      .hero { padding: 80px 0 65px; }
-      h1 { letter-spacing: -2px; }
-    }
-  </style>
+  <meta name="theme-color" content="#dce8f2">
+  <meta name="description" content="Ataoawa 的小小创作空间。随便做了一点我喜欢的东西咩。">
+  <title>Ataoawa · 随便做一点喜欢的东西</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav class="wrap">
-      <a class="logo" href="#">Ataoawa.</a>
-      <div class="nav-links">
-        <a href="#works">作品</a>
-        <a href="#about">关于</a>
-      </div>
-    </nav>
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="回到首页">Ataoawa<span>✿</span></a>
+    <!-- 将 href="#" 替换成你的独立「关于我」网站地址即可 -->
+    <a class="about-link" href="#" title="以后可以在这里填写独立的关于我页面网址">关于我 <span>↗</span></a>
   </header>
 
   <main>
-    <section class="hero wrap">
-      <div class="eyebrow">WELCOME TO MY LITTLE WORLD</div>
-      <h1>Just do<br>what <span>I want.</span></h1>
-      <p class="intro">
-        随便做了一点我喜欢的东西咩。<br>
-        Games, stories, ideas, and everything in between.
-      </p>
-      <div class="hero-note">(～￣▽￣)～</div>
+    <section class="hero" id="home">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="time-block" id="timeBlock">
+          <p class="eyebrow" data-depth="0.45">A LITTLE SPACE BY ATAOAWA</p>
+          <div class="date-line" data-depth="0.8" id="dateText">2026年11月30日 星期一</div>
+          <div class="time-line" data-depth="1.25" id="timeText">21:00:00</div>
+          <div class="time-rule" data-depth="1.5"></div>
+          <p class="time-note" data-depth="0.65">今天也做一点喜欢的事情吧。</p>
+        </div>
+
+        <div class="avatar-orbit" id="avatarOrbit" aria-label="Ataoawa 的手绘头像">
+          <div class="avatar-ring"></div>
+          <img src="assets/atao-avatar.jpg" alt="Ataoawa 手绘小头像" class="avatar-img">
+          <span class="avatar-sparkle sparkle-one">✦</span>
+          <span class="avatar-sparkle sparkle-two">✧</span>
+        </div>
+
+        <div class="character-wrap" id="characterWrap">
+          <span class="character-caption">hello, there!</span>
+          <img src="assets/atao-minecraft.png" alt="Ataoawa 的 Minecraft 角色" class="character-img">
+        </div>
+        <div class="scroll-hint"><span></span> SCROLL A LITTLE</div>
+      </div>
     </section>
 
-    <section class="section wrap" id="works">
-      <div class="eyebrow">MY CREATIONS</div>
-      <h2 class="section-title">一些喜欢的作品</h2>
-
-      <article class="card">
-        <div class="tag">GAME PROJECT · 01</div>
-        <h3>勇者大陆</h3>
-        <p>
-          一个关于归来、记忆、选择与等待的奇幻冒险故事。
-          旅途还在继续……
-        </p>
-        <span class="card-link">Coming soon ↗</span>
+    <section class="content-section intro-section" id="intro">
+      <div class="section-kicker">01 / ABOUT THIS SPACE</div>
+      <article class="intro-card lift-card">
+        <div class="intro-decoration">✿</div>
+        <p class="hello">Hello, I'm <span>Ataoawa.</span></p>
+        <h1>随便做了一点我喜欢的东西咩。</h1>
+        <p class="intro-copy">这里是我的小小创作空间。放一些游戏、想法、尝试，还有那些突然想做出来的东西。</p>
+        <p class="intro-signature">Just do what I want. <span>(～￣▽￣)～</span></p>
       </article>
     </section>
 
-    <section class="section wrap" id="about">
-      <div class="eyebrow">A LITTLE ABOUT ME</div>
-      <h2 class="section-title">关于 Ataoawa</h2>
-      <p class="about">
-        一个喜欢创造游戏、编织故事和尝试新点子的普通创作者。
-        这里记录着我喜欢的东西，以及那些正在慢慢实现的想法。
-        <br><br>
-        No big plans. Just do what I want. ^^
-      </p>
+    <section class="content-section works-section" id="works">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">02 / LITTLE CREATIONS</div>
+          <h2>写作随便做做<span>✧</span></h2>
+          <p>一些正在做、做过，或者只是突然想做的东西。</p>
+        </div>
+        <span class="heading-flower">✿</span>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card lift-card" href="#" aria-label="《勇者大陆》项目介绍（链接待补充）">
+          <div class="project-art game-art">
+            <span class="art-stars">✦　·　✧</span>
+            <span class="game-title">勇者大陆</span>
+            <span class="game-subtitle">A JOURNEY BEYOND THE ECHOES</span>
+            <span class="art-bottom">AN INDIE RPG PROJECT</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">GAME DEVELOPMENT</span><h3>《勇者大陆》</h3></div>
+            <span class="project-arrow">↗</span>
+            <p>一个关于归来、记忆、选择与等待的 RPG 冒险故事。</p>
+          </div>
+        </a>
+
+        <article class="project-card future-card lift-card">
+          <div class="future-art">
+            <span class="future-plus">＋</span>
+            <span>something<br>new is growing</span>
+            <span class="future-flower">✿</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">MORE TO COME</span><h3>下一件喜欢的事</h3></div>
+            <span class="project-arrow">✧</span>
+            <p>这里留给未来的灵感。等我想做的时候，再把它放进来。</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      © 2026 Ataoawa. Made with curiosity and a little imagination.
-    </div>
+  <footer class="footer">
+    <span>Made with a little curiosity & lots of cornflowers.</span>
+    <span>© <span id="yearText"></span> Ataoawa</span>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
