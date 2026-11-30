@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="随便做了一点我喜欢的东西咩 just do what i want ^^">
+  <title>Ataoawa — Creative Space</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #101522;
+      color: #e9eaf2;
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 88%); margin: auto; }
+    header {
+      padding: 26px 0;
+      border-bottom: 1px solid #ffffff16;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .logo { font-size: 23px; font-weight: 750; letter-spacing: 1px; }
+    .nav-links { display: flex; gap: 25px; color: #b8bfd1; font-size: 14px; }
+    .nav-links a:hover { color: #d9b8ff; }
+    .hero { padding: 115px 0 100px; }
+    .eyebrow { color: #c7a7f5; letter-spacing: 3px; font-size: 12px; }
+    h1 {
+      font-size: clamp(48px, 9vw, 88px);
+      line-height: 1.12;
+      margin: 20px 0;
+      letter-spacing: -3px;
+    }
+    h1 span { color: #c7a7f5; }
+    .intro { color: #aeb6c9; font-size: 18px; max-width: 580px; }
+    .hero-note { color: #8993aa; margin-top: 28px; }
+    .section { padding: 55px 0 75px; }
+    .section-title { font-size: 25px; margin-bottom: 25px; }
+    .card {
+      background: linear-gradient(135deg, #20283b, #171e2d);
+      border: 1px solid #ffffff16;
+      border-radius: 18px;
+      padding: 30px;
+      transition: transform .2s, border-color .2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: #b99ae966; }
+    .tag { color: #c7a7f5; font-size: 12px; letter-spacing: 2px; }
+    .card h3 { font-size: 23px; margin: 12px 0 8px; }
+    .card p { color: #aeb6c9; margin: 0; }
+    .card-link { display: inline-block; margin-top: 20px; color: #d7c1fa; }
+    .about { color: #aeb6c9; max-width: 650px; }
+    footer {
+      border-top: 1px solid #ffffff16;
+      padding: 28px 0;
+      color: #8993aa;
+      font-size: 13px;
+    }
+    @media(max-width: 600px) {
+      .nav-links { gap: 12px; font-size: 12px; }
+      .hero { padding: 80px 0 65px; }
+      h1 { letter-spacing: -2px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="logo" href="#">Ataoawa.</a>
+      <div class="nav-links">
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="eyebrow">WELCOME TO MY LITTLE WORLD</div>
+      <h1>Just do<br>what <span>I want.</span></h1>
+      <p class="intro">
+        随便做了一点我喜欢的东西咩。<br>
+        Games, stories, ideas, and everything in between.
+      </p>
+      <div class="hero-note">(～￣▽￣)～</div>
+    </section>
+
+    <section class="section wrap" id="works">
+      <div class="eyebrow">MY CREATIONS</div>
+      <h2 class="section-title">一些喜欢的作品</h2>
+
+      <article class="card">
+        <div class="tag">GAME PROJECT · 01</div>
+        <h3>勇者大陆</h3>
+        <p>
+          一个关于归来、记忆、选择与等待的奇幻冒险故事。
+          旅途还在继续……
+        </p>
+        <span class="card-link">Coming soon ↗</span>
+      </article>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="eyebrow">A LITTLE ABOUT ME</div>
+      <h2 class="section-title">关于 Ataoawa</h2>
+      <p class="about">
+        一个喜欢创造游戏、编织故事和尝试新点子的普通创作者。
+        这里记录着我喜欢的东西，以及那些正在慢慢实现的想法。
+        <br><br>
+        No big plans. Just do what I want. ^^
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © 2026 Ataoawa. Made with curiosity and a little imagination.
+    </div>
+  </footer>
+</body>
+</html>
