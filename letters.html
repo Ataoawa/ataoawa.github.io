@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dce8f2">
+  <meta name="description" content="给 Ataoawa 留一封信。">
+  <title>Ataoawa Letters · 一封匿名信</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="letters.css">
+</head>
+<body>
+  <div class="page-backdrop" aria-hidden="true"></div>
+  <div class="ambient-glow glow-one" aria-hidden="true"></div>
+  <div class="ambient-glow glow-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html">Ataoawa<span>✿</span></a>
+    <a class="back-link" href="index.html">← 回到 Ataoawa</a>
+  </header>
+
+  <main class="letters-main">
+    <section class="letters-hero">
+      <div class="hero-flower flower-left">✿</div>
+      <p class="eyebrow">A LITTLE PLACE FOR YOUR WORDS</p>
+      <h1>给 Ataoawa 留一封信</h1>
+      <p class="hero-subtitle">有些话，也许可以在这里轻轻说出来。</p>
+      <div class="hero-divider"><span>✧</span></div>
+      <p class="hero-note">不需要署名，也不必拘谨。谢谢你愿意路过这里。</p>
+      <div class="hero-flower flower-right">✿</div>
+    </section>
+
+    <section class="write-panel glass-panel" id="writePanel">
+      <div class="panel-heading">
+        <div>
+          <span class="section-kicker">01 / SEND A LETTER</span>
+          <h2>写一封匿名信</h2>
+        </div>
+        <span class="heading-stamp">✉</span>
+      </div>
+      <form id="letterForm" class="letter-form">
+        <label class="sr-only" for="letterMessage">你的信件内容</label>
+        <textarea id="letterMessage" name="message" maxlength="2000" required placeholder="想说什么都可以……\n\n最近的心情、一个小小的问题，或者只是想打个招呼。"></textarea>
+        <div class="form-bottom">
+          <span class="character-count"><span id="charCount">0</span> / 2000</span>
+          <button class="send-button" type="submit">把信寄出去 <span>↗</span></button>
+        </div>
+        <p class="form-hint">匿名寄出 · 只有收到回复并公开的信件才会出现在下面的信件墙</p>
+      </form>
+    </section>
+
+    <section class="wall-section" id="letterWall">
+      <div class="wall-heading">
+        <div>
+          <span class="section-kicker">02 / LITTLE NOTES</span>
+          <h2>一些路过的心意 <span>(｡･ω･｡)</span></h2>
+          <p>被认真读过，也被温柔地收好了。</p>
+        </div>
+        <div class="wall-count"><span>✉</span> LETTERS</div>
+      </div>
+      <div class="notes-grid" id="notesGrid">
+        <article class="note-card" data-color="blue" data-message="最近在做什么呀？感觉好久没看到新作品了！" data-reply="最近在努力做《勇者大陆》呢！虽然进度有点慢，不过会继续加油的！(๑•̀ㅂ•́)و✧" data-date="2026.11.30">
+          <div class="note-glass"></div>
+          <button class="sticky-note blue-note" type="button" aria-label="展开一封匿名信">
+            <span class="tape"></span><span class="note-label">一封匿名来信 <i>✧</i></span>
+            <span class="note-message">最近在做什么呀？感觉好久没看到新作品了！</span>
+            <span class="note-date">2026.11.30</span>
+          </button>
+          <div class="reply-peek lavender-reply"><span>↳ Ataoawa 的回复</span><p>最近在努力做《勇者大陆》呢！虽然进度有点慢……</p></div>
+          <span class="card-sparkle">✦</span>
+        </article>
+        <article class="note-card" data-color="lavender" data-message="如果可以去一个幻想中的地方，你会想去哪里？" data-reply="大概是一个有很大很大的花海，风吹过的时候能听见花朵说悄悄话的地方吧。" data-date="2026.11.28">
+          <div class="note-glass"></div>
+          <button class="sticky-note lavender-note" type="button" aria-label="展开一封匿名信">
+            <span class="tape"></span><span class="note-label">一封匿名来信 <i>♡</i></span>
+            <span class="note-message">如果可以去一个幻想中的地方，你会想去哪里？</span>
+            <span class="note-date">2026.11.28</span>
+          </button>
+          <div class="reply-peek blue-reply"><span>↳ Ataoawa 的回复</span><p>大概是一个有很大很大的花海……</p></div>
+          <span class="card-sparkle">✧</span>
+        </article>
+        <article class="note-card" data-color="blue" data-message="希望你做游戏的时候也能一直感到快乐！期待《勇者大陆》！" data-reply="收到这份祝福啦！我会慢慢做下去的，也希望你每天都能遇到一点开心的事情。" data-date="2026.11.25">
+          <div class="note-glass"></div>
+          <button class="sticky-note blue-note note-tilt-left" type="button" aria-label="展开一封匿名信">
+            <span class="tape"></span><span class="note-label">一封匿名来信 <i>✿</i></span>
+            <span class="note-message">希望你做游戏的时候也能一直感到快乐！期待《勇者大陆》！</span>
+            <span class="note-date">2026.11.25</span>
+          </button>
+          <div class="reply-peek lavender-reply"><span>↳ Ataoawa 的回复</span><p>收到这份祝福啦！我会慢慢做下去的……</p></div>
+          <span class="card-sparkle">✦</span>
+        </article>
+      </div>
+      <p class="wall-footnote">每一张便利贴，都是一段被留下来的小小心意。</p>
+    </section>
+  </main>
+
+  <footer class="footer"><span>Made with a little curiosity & lots of cornflowers.</span><span>© <span id="yearText"></span> Ataoawa</span></footer>
+
+  <div class="modal-backdrop" id="letterModal" aria-hidden="true">
+    <section class="letter-modal glass-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="关闭">×</button>
+      <p class="section-kicker">A LETTER & A REPLY</p>
+      <h2 id="modalTitle">一封被认真收好的信</h2>
+      <div class="detail-note blue-note"><span class="note-label">匿名来信 <i>✧</i></span><p id="modalMessage"></p><span class="note-date" id="modalDate"></span></div>
+      <div class="detail-note lavender-note"><span class="note-label">↳ Ataoawa 的回复</span><p id="modalReply"></p></div>
+      <p class="modal-signoff">谢谢你来这里留下故事。 ♡</p>
+    </section>
+  </div>
+
+  <div class="send-overlay" id="sendOverlay" aria-hidden="true">
+    <div class="send-scene">
+      <div class="flight-trail"></div>
+      <div class="envelope" id="flyingEnvelope"><div class="envelope-flap"></div><div class="envelope-heart">✿</div></div>
+      <div class="send-success" id="sendSuccess">
+        <span class="success-icon">✉</span>
+        <h2>信件已经寄出</h2>
+        <p>谢谢你愿意留下这些话。</p>
+        <div class="success-actions"><button class="send-button" id="writeAgain">再写一封</button><button class="browse-button" id="browseLetters">浏览公开信件</button></div>
+        <p class="preview-warning">当前是界面预览：信件尚未保存。连接信箱服务后即可真正寄出。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="letters.js"></script>
+</body>
+</html>
